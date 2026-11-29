@@ -3,7 +3,7 @@
     import SolyncLogo from '#lib/components/SolyncLogo.svelte';
     import PageContainer from '#lib/components/assets/PageContainer.svelte';
     import NavigationArrow from '#lib/components/assets/NavigationArrow.svelte';
-    import SmallPost from '#lib/components/blog/SmallPost.svelte';
+    import PostCarousel from '#lib/components/blog/PostCarousel.svelte';
     import OurProjects from '#lib/components/index/OurProjects.svelte';
     import OurTeam from '#lib/components/index/OurTeam.svelte';
     import { stores as waveStores } from '#lib/stores/persistentWave.js';
@@ -24,7 +24,7 @@
     const { data }: PageProps = $props();
 </script>
 
-<section class="flex flex-col gap-14">
+<section class="flex flex-col gap-30">
     <div
         class="relative text-white shadow-2xl/20"
         use:rs={{
@@ -96,21 +96,32 @@
         </PageContainer>
     </div>
 
-    <div class="space-y-4">
-        <h2 class="text-5xl font-black">Our projects.</h2>
-        <p class="text-xl font-medium md:max-w-140">
-            We collaboratively build tools that spark our curiosity and address human needs, with a user-first approach.
-        </p>
+    <div class="space-y-10">
+        <div class="flex flex-col items-center justify-between text-center 2xl:flex-row 2xl:text-left">
+            <h2 class="text-accent text-9xl font-black 2xl:text-[180px] 2xl:leading-14 2xl:text-nowrap">Our work</h2>
+            <p class="text-center text-xl font-medium 2xl:max-w-100 2xl:text-right">
+                We collaboratively build tools that spark our curiosity and address human needs, with a user-first approach.
+            </p>
+        </div>
 
         <OurProjects projects={data.projects} />
         <div class="flex w-full flex-col items-end">
-            <NavigationArrow href="/about#our-work" text="see more projects" />
+            <Button href="/about#our-work" class="text-accent! w-fit self-center! bg-white font-bold">
+                see more of our projects
+                <img
+                    src="/images/arrow-sorange2.svg"
+                    alt="Arrow"
+                    class="overflow-hidden transition-transform duration-200 group-hover:translate-x-2"
+                    loading="lazy"
+                />
+            </Button>
         </div>
     </div>
 
-    <div class="space-y-4">
-        <h2 class="text-5xl font-black">Meet the team.</h2>
-        <p class="text-xl font-medium md:max-w-110">
+    <div class="space-y-10">
+        <h2 class="text-accent text-center text-9xl font-black lg:leading-14">Meet the team</h2>
+
+        <p class="text-center text-xl font-medium">
             The people who made all this possible. Interested? <a href="/apply" class="text-accent hover:underline">Join us</a>, and help
             build what's next, together.
         </p>
@@ -118,33 +129,25 @@
     </div>
 
     <div class="space-y-4">
-        <h2 class="text-5xl font-black">From the Blog.</h2>
-        <p class="text-xl font-medium md:max-w-140">Words from the people behind Solync.</p>
-        {#if data.blogArticles.length === 0}
-            <p class="text-xl text-black">No articles found.</p>
-        {:else}
-            <div class="grid grid-cols-1 gap-4 xl:grid-cols-2">
-                {#each data.blogArticles as article}
-                    <SmallPost
-                        date={article.date}
-                        title={article.title}
-                        description={article.description}
-                        link={article.slug}
-                        category={article.categories[0]}
-                        image={article.image || '/images/articles/fallback.png'}
-                        mobile={article.mobile}
-                    />
-                {/each}
-            </div>
-        {/if}
-        <div class="flex w-full flex-col items-end">
-            <NavigationArrow href="/blog" text="more from the blog" />
+        <h2 class="text-accent text-center text-9xl font-black lg:leading-14">What we're up to</h2>
+        <PostCarousel posts={data.blogArticles} />
+
+        <div class="flex w-full flex-col pt-16">
+            <Button href="/blog" class="text-accent! w-fit self-center! bg-white font-bold">
+                read more at our blog
+                <img
+                    src="/images/arrow-sorange2.svg"
+                    alt="Arrow"
+                    class="overflow-hidden transition-transform duration-200 group-hover:translate-x-2"
+                    loading="lazy"
+                />
+            </Button>
         </div>
     </div>
 
     <!-- may remove this or make it a component. so far its only in the about page -->
-    <div class="flex w-full flex-col items-center justify-center gap-4 text-center text-4xl font-bold">
-        <p>Building what comes next, together.</p>
-        <SolyncLogo iconOnly={true} class="fill-accent w-30" />
+    <div class="flex w-full flex-col items-center justify-center gap-4 text-center text-6xl text-[#444444]">
+        <p class="font-light">Building what comes next, <span class="font-black">together.</span></p>
+        <SolyncLogo iconOnly={true} class="fill-accent w-50" />
     </div>
 </section>
