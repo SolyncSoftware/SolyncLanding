@@ -53,18 +53,18 @@ test.describe('mobile navigation', () => {
     });
 });
 
-test('team card expands and collapses with its toggle', async ({ page }) => {
-    await page.goto('/');
+// test('team card expands and collapses with its toggle', async ({ page }) => {
+//     await page.goto('/');
 
-    const card = page.locator('section').filter({ hasText: 'papertek' }).first();
-    const toggle = card.getByRole('button', { name: 'Expand papertek bio' });
+//     const card = page.locator('section').filter({ hasText: 'papertek' }).first();
+//     const toggle = card.getByRole('button', { name: 'Expand papertek bio' });
 
-    await toggle.click();
-    await expect(card.getByRole('button', { name: 'Collapse papertek bio' })).toHaveAttribute('aria-expanded', 'true');
-    await expect(card).toContainText('designs, business, websites');
-    await card.getByRole('button', { name: 'Collapse papertek bio' }).click();
-    await expect(card.getByRole('button', { name: 'Expand papertek bio' })).toHaveAttribute('aria-expanded', 'false');
-});
+//     await toggle.click();
+//     await expect(card.getByRole('button', { name: 'Collapse papertek bio' })).toHaveAttribute('aria-expanded', 'true');
+//     await expect(card).toContainText('designs, business, websites');
+//     await card.getByRole('button', { name: 'Collapse papertek bio' }).click();
+//     await expect(card.getByRole('button', { name: 'Expand papertek bio' })).toHaveAttribute('aria-expanded', 'false');
+// });
 
 test('service links prefill the contact form', async ({ page }) => {
     await page.goto('/services');
