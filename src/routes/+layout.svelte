@@ -109,7 +109,7 @@
 <!-- pretty hard coded for the header but yeah. negative values work best -->
 {#key page.url.pathname}
     <main
-        class="3xl:mx-auto -mt-32.5 mb-32.5 flex max-w-500 flex-col font-sans 2xl:mx-50"
+        class="3xl:mx-auto mx-5 -mt-32.5 mb-32.5 flex max-w-500 flex-col font-sans 2xl:mx-50"
         in:fade={{ duration: 200, delay: 300 }}
         out:fade={{ duration: 200 }}
         onintroend={handleIntroEnd}
