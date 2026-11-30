@@ -61,7 +61,7 @@
     <AnnouncementContainer />
 {/if}
 
-<header class="bg-accent flex w-full items-center justify-between px-5 pt-6 pb-40 2xl:px-50">
+<header class="bg-accent flex w-full items-center justify-between px-5 pt-6 pb-40 2xl:px-70">
     <!-- Logo -->
     <div class="relative top-0 flex min-w-0 flex-1 flex-row items-center gap-5 lg:gap-6">
         <a
