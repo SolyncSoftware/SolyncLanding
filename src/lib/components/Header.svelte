@@ -61,7 +61,7 @@
     <AnnouncementContainer />
 {/if}
 
-<header class="bg-accent flex w-full items-center justify-between px-5 pt-6 pb-40 2xl:px-70">
+<header class="bg-accent flex w-full items-center justify-between px-5 pt-6 pb-40 2xl:px-50">
     <!-- Logo -->
     <div class="relative top-0 flex min-w-0 flex-1 flex-row items-center gap-5 lg:gap-6">
         <a
@@ -75,7 +75,7 @@
         >
             <SolyncLogo
                 iconOnly={true}
-                class="w-16 fill-white transition-all duration-300 ease-in-out group-hover:scale-102 group-hover:fill-black sm:w-20"
+                class="w-16 fill-white transition-all duration-300 ease-in-out group-hover:scale-102 group-hover:fill-black"
             />
         </a>
 

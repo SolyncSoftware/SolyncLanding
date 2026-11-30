@@ -134,7 +134,7 @@
 </script>
 
 <footer class="bg-deepblack text-xl text-white">
-    <div class="bg-accent flex justify-between px-5 py-8 2xl:px-70">
+    <div class="bg-accent flex justify-between px-5 py-8 2xl:px-50">
         <div class="flex flex-col gap-2 text-5xl font-light text-white">
             <span>We're an independent software collective</span>
             <span>creating user-first experiences.</span>
@@ -168,7 +168,7 @@
             </div>
         </section>
     </div>
-    <div class="flex flex-col gap-3 px-5 py-6 lg:flex-row 2xl:px-70 [&_p]:text-xl [&_p]:leading-[1em]">
+    <div class="flex flex-col gap-3 px-5 py-6 lg:flex-row 2xl:px-50 [&_p]:text-xl [&_p]:leading-[1em]">
         {#each footerSections as { title, links }}
             <section
                 class="[&_p]:font-blue [&>*:first-child]:text-accent flex flex-col gap-3 leading-[1em] text-white/70 lg:gap-2 [&_a]:hover:text-white [&>*:first-child]:font-black"
