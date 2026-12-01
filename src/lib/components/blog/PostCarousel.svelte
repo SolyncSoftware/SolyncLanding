@@ -59,7 +59,7 @@
 
 <svelte:window onresize={scheduleStagger} />
 
-<section class="-mx-5 flex w-auto flex-col gap-4 2xl:-mx-70">
+<section class="-mx-5 flex w-auto flex-col gap-4 2xl:-mx-50">
     {#if posts.length === 0}
         <p class="text-xl text-black">No articles found.</p>
     {:else}

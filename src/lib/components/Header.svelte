@@ -75,7 +75,7 @@
         >
             <SolyncLogo
                 iconOnly={true}
-                class="w-16 fill-white transition-all duration-300 ease-in-out group-hover:scale-102 group-hover:fill-black sm:w-20"
+                class="w-16 fill-white transition-all duration-300 ease-in-out group-hover:scale-102 group-hover:fill-black"
             />
         </a>
 

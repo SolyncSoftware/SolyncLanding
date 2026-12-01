@@ -136,7 +136,7 @@
     --font-monospace: 'Red Hat Monospace', monospace;
 
     /* Responsiveness */
-    --breakpoint-3xl: 2100px; /* Wide screen */
+    --breakpoint-3xl: 150rem; /* Wide screen */
 }
 
 /* hi, john here. this is here because font-display needs to be bolded. thats all */
