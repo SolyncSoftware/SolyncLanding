@@ -92,18 +92,18 @@ const teamData: TeamMember[] = [
         bio: "Hello! I'm Skyweaver, or Sky for short. I'm a student graphic designer in Texas. Some of my interests include: vocal synths, CDs and physical media, photography, Top Gear, and the indie web (especially forums)."
     },
     {
-        id: 155797753,
-        realName: 'Team Solync',
-        username: 'Solync',
-        bio: 'The Solync user',
-        showUser: false
-    },
-    {
         id: 248024560,
         realName: 'Hazel Evergarden',
         username: 'hazelcaffe',
         github: 'hazelcaffe',
         bio: "Hi, I'm Hazel! I do system administration and fullstack development (although I prefer backend more). I mainly work in TypeScript, but I know some other languages!"
+    },
+    {
+        id: 155797753,
+        realName: 'Team Solync',
+        username: 'Solync',
+        bio: 'The Solync user',
+        showUser: false
     }
 ];
 
