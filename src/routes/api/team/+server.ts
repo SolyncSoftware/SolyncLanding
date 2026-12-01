@@ -103,7 +103,7 @@ const teamData: TeamMember[] = [
         realName: 'Hazel Evergarden',
         username: 'hazelcaffe',
         github: 'hazelcaffe',
-        bio: ''
+        bio: "Hi, I'm Hazel! I do system administration and fullstack development (although I prefer backend more). I mainly work in TypeScript, but I know some other languages!"
     }
 ];
 
