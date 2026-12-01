@@ -97,6 +97,13 @@ const teamData: TeamMember[] = [
         username: 'Solync',
         bio: 'The Solync user',
         showUser: false
+    },
+    {
+        id: 248024560,
+        realName: 'Hazel Evergarden',
+        username: 'hazelcaffe',
+        github: 'hazelcaffe',
+        bio: "Hi, I'm Hazel! I do system administration and fullstack development (although I prefer backend more). I mainly work in TypeScript, but I know some other languages!"
     }
 ];
 
