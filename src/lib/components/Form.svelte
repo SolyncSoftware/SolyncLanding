@@ -11,6 +11,7 @@
         span?: number; // how many columns the field should span (default 1)
         class?: string;
         required?: boolean;
+        maxLength?: number;
     }
 
     let {
@@ -62,6 +63,16 @@
         if (requiredFieldsMissing()) {
             loading = false;
             response = { type: 'error', message: 'Please fill in all the required fields.' };
+            return;
+        }
+
+        const oversizedField = fields.find((field) => field.maxLength !== undefined && formData[field.name]?.trim().length > field.maxLength);
+        if (oversizedField) {
+            loading = false;
+            response = {
+                type: 'error',
+                message: `${oversizedField.label ?? oversizedField.name} is too long. Please shorten it to ${oversizedField.maxLength} characters or fewer.`
+            };
             return;
         }
 

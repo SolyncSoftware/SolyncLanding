@@ -38,6 +38,9 @@ export const POST: RequestHandler = async ({ request }) => {
         if (!res.ok) {
             const errorText = await res.text();
             console.error('discord webhook error:', res.status, errorText);
+            if (res.status === 413) {
+                throw new Error('Contact payload is too large', { cause: { statusCode: 413 } });
+            }
             throw new Error('failed to send to discord', { cause: { statusCode: 502 } });
         }
 

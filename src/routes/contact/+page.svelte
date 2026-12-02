@@ -29,6 +29,9 @@
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(formData)
         });
+        if (res.status === 413) {
+            throw new Error('Your submission is too large. Please shorten your message and try again.');
+        }
         const result = await res.json();
         if (!res.ok) {
             throw new Error(result.error || 'error submitting form');
@@ -66,8 +69,8 @@
                         bind:loading={isSubmitting}
                         bind:response
                         fields={[
-                            { name: 'name', label: 'Name', placeholder: 'ex. Cappucino Assassino', type: 'text', required: true, span: 1 },
-                            { name: 'email', label: 'Email', placeholder: 'ex. alice@aol.com', type: 'email', required: true, span: 1 },
+                            { name: 'name', label: 'Name', placeholder: 'ex. Cappucino Assassino', type: 'text', required: true, span: 1, maxLength: 100 },
+                            { name: 'email', label: 'Email', placeholder: 'ex. alice@aol.com', type: 'email', required: true, span: 1, maxLength: 255 },
                             {
                                 name: 'reason',
                                 type: 'select',
@@ -96,6 +99,7 @@
                                 rows: 3,
                                 required: true,
                                 span: 2,
+                                maxLength: 1024,
                                 class: 'rounded-4xl!'
                             }
                         ]}
@@ -104,7 +108,7 @@
                     />
                     <div class="flex w-full min-w-0 flex-col-reverse items-stretch gap-3 sm:flex-row sm:items-center sm:justify-between">
                         {#if response && response.type == 'error'}
-                            <div class="flex min-w-0 flex-row items-center gap-2">
+                            <div class="flex min-w-0 flex-row items-center gap-2" role="alert">
                                 <CircleX class="text-error shrink-0" />
                                 <p class="text-error leading-[1.2]">{response?.message}</p>
                             </div>
