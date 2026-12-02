@@ -63,6 +63,9 @@
             method: 'POST',
             body: payload
         });
+        if (res.status === 413) {
+            throw new Error('Your submission is too large. Please shorten your answers or use a smaller resume and try again.');
+        }
         const result = await res.json();
 
         if (!res.ok) {
@@ -200,8 +203,8 @@
                     bind:loading={isSubmitting}
                     bind:response
                     fields={[
-                        { name: 'name', label: 'Name', placeholder: 'Your name', type: 'text', required: true, span: 1 },
-                        { name: 'email', label: 'Email', placeholder: 'Your email', type: 'email', required: true, span: 1 },
+                        { name: 'name', label: 'Name', placeholder: 'Your name', type: 'text', required: true, span: 1, maxLength: 100 },
+                        { name: 'email', label: 'Email', placeholder: 'Your email', type: 'email', required: true, span: 1, maxLength: 255 },
                         {
                             name: 'reason',
                             type: 'select',
@@ -224,6 +227,7 @@
                             rows: 1,
                             required: true,
                             span: 2,
+                            maxLength: 1024,
                             class: 'rounded-4xl!'
                         },
                         {
@@ -234,6 +238,7 @@
                             rows: 1,
                             required: true,
                             span: 2,
+                            maxLength: 1024,
                             class: 'rounded-4xl!'
                         },
                         {
@@ -244,6 +249,7 @@
                             rows: 1,
                             required: true,
                             span: 2,
+                            maxLength: 1024,
                             class: 'rounded-4xl!'
                         },
                         {
@@ -254,6 +260,7 @@
                             rows: 2,
                             required: true,
                             span: 2,
+                            maxLength: 1024,
                             class: 'rounded-4xl!'
                         },
                         {
@@ -262,7 +269,8 @@
                             placeholder: 'Link to your portfolio or website',
                             type: 'url',
                             rows: 1,
-                            span: 2
+                            span: 2,
+                            maxLength: 1024
                         }
                     ]}
                     onsubmit={handleSubmit}
@@ -282,14 +290,14 @@
                         onchange={handleFileChange}
                     />
                     {#if fileError}
-                        <p class="text-error">{fileError}</p>
+                        <p class="text-error" role="alert">{fileError}</p>
                     {/if}
                 </div>
             </div>
 
             <div class="flex w-full min-w-0 flex-col-reverse items-stretch gap-3 sm:flex-row sm:items-center sm:justify-end">
                 {#if response && response.type == 'error'}
-                    <div class="flex min-w-0 flex-row items-center gap-2">
+                    <div class="flex min-w-0 flex-row items-center gap-2" role="alert">
                         <CircleX class="text-error shrink-0" />
                         <p class="text-error max-w-[12em] leading-[1em]">{response?.message}</p>
                     </div>

@@ -73,6 +73,9 @@ export const POST: RequestHandler = async ({ request }) => {
         });
 
         if (!discordResponse.ok) {
+            if (discordResponse.status === 413) {
+                throw new Error('Application payload is too large', { cause: { statusCode: 413 } });
+            }
             throw new Error('failed to send application to discord', { cause: { statusCode: 502 } });
         }
 
