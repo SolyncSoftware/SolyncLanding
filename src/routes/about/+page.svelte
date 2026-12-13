@@ -37,7 +37,7 @@
     </PageContainer>
     <div class="space-y-4">
         <div class="relative overflow-hidden rounded-4xl bg-white p-6 pt-8 text-xl shadow-xl/4 sm:p-11">
-            <h2 class="text-accent mb-20 max-w-100 text-7xl leading-14 font-black"><span class="font-thin">What we</span> Build</h2>
+            <h2 class="text-accent mb-20 max-w-100 text-7xl leading-14 font-black"><span class="font-normal">What we</span> Build</h2>
             <div class="max-w-170 space-y-4 [&>p]:font-medium">
                 <p>
                     We've created software like <a
@@ -66,7 +66,7 @@
         </div>
 
         <div class="bg-accent relative flex flex-col items-end overflow-hidden rounded-4xl p-6 pt-8 text-right text-xl shadow-xl/4 sm:p-11">
-            <h2 class="mb-20 max-w-100 text-7xl leading-14 font-black text-white"><span class="font-thin">How we</span> Work</h2>
+            <h2 class="mb-20 max-w-100 text-7xl leading-14 font-black text-white"><span class="font-normal">How we</span> Work</h2>
 
             <div class="max-w-170 space-y-4 [&>p]:font-medium">
                 <p>
@@ -86,7 +86,7 @@
             <img src="images/people-vector.svg" alt="building tools" class="absolute top-1/2 left-0 -translate-y-1/2" />
         </div>
     </div>
-    <p class="w-full text-center text-6xl font-thin">And how <span class="text-accent font-black">you</span> can help us;</p>
+    <p class="w-full text-center text-6xl font-normal">And how <span class="text-accent font-black">you</span> can help us;</p>
 
     <div class="grid gap-4 text-xl sm:grid-cols-2">
         <a
@@ -121,8 +121,6 @@
         </a>
     </div>
 
-    <hr class="border-accent rounded-full border-t-4 2xl:-mx-12" />
-
     <div class="-ml-12 flex gap-12">
         <div class="bg-accent relative mt-15 w-2 shrink-0 rounded-full">
             <span class="bg-accent absolute -top-11 -left-4 h-10 w-10 rounded-full"></span>
@@ -153,7 +151,7 @@
     </div>
 
     <div class="relative mt-40 flex w-full flex-col items-center justify-center gap-4 text-center">
-        <p class="text-accent text-7xl">And that's us!</p>
+        <p class="text-accent text-7xl font-black">And that's us!</p>
         <p class="max-w-400 text-4xl">Now we've spilled everything about Solync and our team, how about you get in touch with us?</p>
         <ButtonNew href="/contact" class="w-fit self-center!">Get in touch</ButtonNew>
         <img src="images/giant-logo-vector.svg" alt="giant logo" class="absolute -z-1 translate-y-23" />

@@ -146,6 +146,10 @@
 
 /* General styles */
 
+h1, h2{
+    line-height: 0.8;
+}
+
 html {
     background-color: var(--color-offwhite);
     color: var(--color-black);

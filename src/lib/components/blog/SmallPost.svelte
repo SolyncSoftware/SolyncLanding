@@ -47,7 +47,7 @@
             </div>
             <p class="-mt-1.5 text-base tracking-wide text-white/60">{category}</p>
         </div>
-        <p>{description}</p>
+        <p class="text-base leading-5">{description}</p>
 
         <div class="flex gap-3">
             <ButtonSimple text="Read more" href={link} class="self-start text-lg! hover:text-white" />
