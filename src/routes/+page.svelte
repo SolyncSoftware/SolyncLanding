@@ -26,7 +26,7 @@
 
 <section class="flex flex-col gap-30">
     <div
-        class="relative text-white shadow-2xl/20"
+        class="relative rounded-4xl text-white shadow-2xl/20"
         use:rs={{
             animation: 'fade-up',
             duration: 1000,
@@ -129,7 +129,7 @@
     </div>
 
     <div class="space-y-4">
-        <h2 class="text-accent text-center text-9xl font-black lg:leading-14">What we're up to</h2>
+        <h2 class="text-accent text-center text-9xl font-black">What we're up to</h2>
         <PostCarousel posts={data.blogArticles} />
 
         <div class="flex w-full flex-col pt-16">

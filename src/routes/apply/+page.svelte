@@ -109,7 +109,7 @@
     <div class="space-y-4">
         <div class="relative overflow-hidden rounded-4xl bg-white p-11 text-xl shadow-xl/4">
             <h2 class="text-accent mb-20 max-w-100 text-7xl leading-14 font-black">
-                <span class="font-thin">What we</span> Offer <span class="text-2xl font-medium">(so far)</span>
+                <span class="font-normal">What we</span> Offer <span class="text-2xl font-medium">(so far)</span>
             </h2>
             <ul class="ml-6 max-w-170 list-disc space-y-4">
                 <li>An organization where the environment and schedule is extremely flexible.</li>
@@ -126,7 +126,7 @@
 
         <div class="relative overflow-hidden rounded-4xl bg-white p-11 text-xl shadow-xl/4">
             <h2 class="text-accent mb-20 max-w-100 text-7xl leading-14 font-black">
-                <span class="font-thin">What we're</span> Looking For
+                <span class="font-normal">What we're</span> Looking For
             </h2>
             <ul class="ml-6 max-w-170 list-disc space-y-4">
                 <li>Curiosity and a willingness to learn and adapt.</li>
@@ -204,7 +204,15 @@
                     bind:response
                     fields={[
                         { name: 'name', label: 'Name', placeholder: 'Your name', type: 'text', required: true, span: 1, maxLength: 100 },
-                        { name: 'email', label: 'Email', placeholder: 'Your email', type: 'email', required: true, span: 1, maxLength: 255 },
+                        {
+                            name: 'email',
+                            label: 'Email',
+                            placeholder: 'Your email',
+                            type: 'email',
+                            required: true,
+                            span: 1,
+                            maxLength: 255
+                        },
                         {
                             name: 'reason',
                             type: 'select',
