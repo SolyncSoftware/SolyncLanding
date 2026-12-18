@@ -2,7 +2,7 @@
 title: Hello SolyncORBIT
 description: Meet SolyncORBIT, our brand new passwordless account system, made for everything Solync.
 author: Solync
-date: '2026-10-31T12:00:00.000Z'
+date: '2026-12-18T12:00:00.000Z'
 categories:
     - announcement
     - news
