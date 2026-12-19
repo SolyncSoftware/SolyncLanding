@@ -81,7 +81,7 @@
                 <div class="embla__container flex gap-4">
                     {#each slides as article, i (i)}
                         <div class="embla__slide">
-                            <div class="embla__slide-inner">
+                            <div class="embla__slide-inner max-w-100 select-none">
                                 <SmallPost
                                     date={article.date}
                                     title={article.title}
