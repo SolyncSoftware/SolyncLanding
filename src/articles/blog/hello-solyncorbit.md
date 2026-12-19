@@ -13,7 +13,7 @@ published: true
 
 Hey everyone!
 
-Today, we're announcing and releasing SolyncORBIT, our brand new account system made for everything Solync. You can [click here to try it out](https://orbit.solync.org).
+Today, we're announcing Alpha testing for SolyncORBIT, our brand new account system made for everything Solync. You can [click here to try it out](https://orbit.solync.org) and test it for us! We're looking for as much feedback as possible.
 
 SolyncORBIT was made to answer a big question, how do we nail the user experience of a passwordless authentication system? Our answer is to give you a one time password, sent to your email, ready to use. You also have other options to log into SolyncORBIT without a password, such as Google, UNTONE, or Discord.
 
