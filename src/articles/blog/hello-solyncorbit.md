@@ -19,7 +19,7 @@ SolyncORBIT was made to answer a big question, how do we nail the user experienc
 
 If a passwordless account system isn't your thing, we're also giving you a way to enter an optional password for your account.
 
-We also want to mention that past Potaro.Wiki and Camellia.Wiki accounts will be migrated to SolyncORBIT, just log in with your original Discord account and SolyncORBIT is ready to use!
+We also want to mention that past Potaro.Wiki accounts will be migrated to SolyncORBIT, just log in with your original Discord account and SolyncORBIT is ready to use!
 
 ![SolyncORBIT's Homepage](/images/articles/orbit-1.png)
 
@@ -27,4 +27,4 @@ We also want to mention that past Potaro.Wiki and Camellia.Wiki accounts will be
 
 ![Account editing with ORBIT](/images/articles/orbit-3.png)
 
-We hope you enjoy our hard work with our services, of course, we have a lot planned for later this year and next year.
+We hope you enjoy our hard work with our services, of course, we have a lot planned for the next year. Thanks for sticking with us!
