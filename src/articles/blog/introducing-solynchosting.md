@@ -69,6 +69,6 @@ Solync Hosting is our new entry into the hosting industry. Our approach to Solyn
 
 To get Solync on track, we need recurring revenue, and it's infrastructure we need anyway. We started building it before and learned a lot from what didn't work. That experience is why we're focusing on a MVP instead of a fully fledged ecosystem.
 
-You can expect alpha testing for Solync Hosting early 2027.
+You can expect alpha testing for Solync Hosting in 2027.
 
 Thank you for reading!
