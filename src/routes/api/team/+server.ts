@@ -69,14 +69,6 @@ const teamData: TeamMember[] = [
         bio: 'Full-stack, backend & Kotlin engineer passionate about decentralized, privacy focused technology and user freedom. Obsessed with polish & performance. In my free time I like playing games & watching anime with my friends, reading manga, and making music.'
     },
     {
-        id: 106450330,
-        realName: 'Cristian',
-        username: 'realcgcristi',
-        github: 'realcgcristi',
-        bsky: 'cgcristi.dev',
-        bio: 'Full-stack developer from Romania, self-taught and also experienced in scalable systems, Linux and cloud infrastructure. Focused on building reliable and high-quality software for the user, not their data.'
-    },
-    {
         id: 137842188,
         realName: 'Sarah',
         username: 'vainangel',
