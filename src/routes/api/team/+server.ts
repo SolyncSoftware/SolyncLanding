@@ -91,6 +91,13 @@ const teamData: TeamMember[] = [
         bio: "Hi, I'm Hazel! I do system administration and fullstack development (although I prefer backend more). I mainly work in TypeScript, but I know some other languages!"
     },
     {
+        id: 80221594,
+        realName: 'Maelstrom',
+        username: 'maelstrom071',
+        github: 'm-doescode',
+        bio: "Hi! I love creating things. I work with native apps and full stack web apps. I'm fluent in C++ and I know a lot of React and TypeScript. I'm also really into open source. I'm all about exploring new heights and want to create something awesome with other people."
+    },
+    {
         id: 155797753,
         realName: 'Team Solync',
         username: 'Solync',
