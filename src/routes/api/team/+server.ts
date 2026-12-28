@@ -69,14 +69,6 @@ const teamData: TeamMember[] = [
         bio: 'Full-stack, backend & Kotlin engineer passionate about decentralized, privacy focused technology and user freedom. Obsessed with polish & performance. In my free time I like playing games & watching anime with my friends, reading manga, and making music.'
     },
     {
-        id: 106450330,
-        realName: 'Cristian',
-        username: 'realcgcristi',
-        github: 'realcgcristi',
-        bsky: 'cgcristi.dev',
-        bio: 'Full-stack developer from Romania, self-taught and also experienced in scalable systems, Linux and cloud infrastructure. Focused on building reliable and high-quality software for the user, not their data.'
-    },
-    {
         id: 137842188,
         realName: 'Sarah',
         username: 'vainangel',
@@ -97,6 +89,13 @@ const teamData: TeamMember[] = [
         username: 'hazelcaffe',
         github: 'hazelcaffe',
         bio: "Hi, I'm Hazel! I do system administration and fullstack development (although I prefer backend more). I mainly work in TypeScript, but I know some other languages!"
+    },
+    {
+        id: 80221594,
+        realName: 'Maelstrom',
+        username: 'maelstrom071',
+        github: 'm-doescode',
+        bio: "Hi! I love creating things. I work with native apps and full stack web apps. I'm fluent in C++ and I know a lot of React and TypeScript. I'm also really into open source. I'm all about exploring new heights and want to create something awesome with other people."
     },
     {
         id: 155797753,
