@@ -21,11 +21,7 @@ Policy, please contact us at [our contact page](/contact) or message us in our [
 
 ## 1. INTERACTIVE SERVICES
 
-Some of Our Services, including but not limited to TheCodingBot, are interactive (the "Interactive Services"). These Interactive
-Services collect user input and may be permanently or temporarily stored for the duration of the action performed. For example with
-TheCodingBot, Data stored permanently includes your Discord UserID for the sole use of, but not limited to, keeping tracking of
-in-service currency (collectively, "Bytes"), and settings, while Data stored temporarily includes results of executed commands or the
-effect of administration tools.
+Some of Our Services—including, but not limited to, SolyncORBIT, Solync Hosting, and official Solync community tools (such as IdeaLync), are interactive (the “Interactive Services”). These Interactive Services collect user input and may permanently or temporarily store data for the duration of the action performed or as needed to provide the service.
 
 ## 2. PERSONALLY IDENTIFIABLE DATA
 
